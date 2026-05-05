@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">8.1 LLM Chatbot</string>
+    <string name="chat_input_hint">Type a message</string>
+    <string name="send_button_text">Send</string>
+</resources>
